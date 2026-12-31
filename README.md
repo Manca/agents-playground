@@ -38,7 +38,7 @@ npm run server   # → http://localhost:3000
 npm test
 ```
 
-## Setup
+## Setup - Testing code review
 
 Create `.env` and fill in your keys:
 
